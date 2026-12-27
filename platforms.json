@@ -1,7 +1,4 @@
 { "windows64": {
     "runner": "windows-2025"
   },
-  "windowsarm64": {
-    "runner": "windows-2025"
-  }
 }
